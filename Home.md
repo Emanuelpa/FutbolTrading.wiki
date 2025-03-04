@@ -10,8 +10,7 @@ FutbolTrading es una aplicación web que ofrece una plataforma de comercio virtu
 
 
 ## Índice
-* Entregable 1
-* Guía de estilo de programación
-* Reglas de programación
-Entregable 1
-[Entregable 1](Entregable-1)
+* [Entregable 1](Entregable-1)
+* [Guía de estilo de programación](Guía-de-estilo-de-programación)
+* [Reglas de programación](Reglas-de-programación)
+
