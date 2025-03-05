@@ -32,3 +32,5 @@ return view('view')->with('viewData', $viewData)
 ### Models
 
 ### Routes
+
+### Views
