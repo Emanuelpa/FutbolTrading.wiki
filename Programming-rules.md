@@ -28,3 +28,7 @@ $viewData = [
 return view('view')->with('viewData', $viewData)
 ```
 * **echo and dd**: Do not use echo or dd().
+
+### Models
+
+### Routes
