@@ -6,6 +6,7 @@
 * All the code must be in English (Except for the text in the views).
 * Use descriptive and meaningful names for variables, functions, and classes. (avoid names like ~~data1~~).
 * Use the camelCase to name the variables and methods.
+* You must use global imports at the beginning of each code file. Do not use global imports after
 * Use descriptive commit messages (e.g., fix: resolve login bug instead of fixed stuff, feat: display all the products ordered by name).
 * Create an exclusive branch for each of the functionalities that you have.
 
@@ -30,7 +31,56 @@ return view('view')->with('viewData', $viewData)
 * **echo and dd**: Do not use echo or dd().
 
 ### Models
+* **Class naming**: The files inside the Models/ folder must be named with the class name using PascalCase. 
+* **Attributes coment**: Make sure to include a comment after the class definition and before the fillable attributes array (include the id, created_at and updated_at attributes. The last two only if you are using timestamps()).
+* **Fillable**: You must define the "protected $fillable = ['att', ...];"
+```
+class ClassName extends Model
+{
+    use HasFactory;
+
+    /**
+     * CLASSNAME ATTRIBUTES
+     * $this->attributes['id'] - int - contains the product primary key (id)
+     *...
+     */
+    protected $fillable = ['description', 'product_id'];
+...
+```
+* **UseFactory**: if you are using factories to seed the database with fake data, make sure to write the "use HasFactory;" inside the class. If you are not, do not include that line.
+* **Eloquent relations**: Implement relationships using Eloquent’s belongsTo, hasMany, or hasOne.
+* **Methods**: You must implement all the getters and setters methods for each attribute, except from the setId() method. Do ot forget the timestamps() methods.
+* **Params and return types**: You must include the type for each param received for the methods. Also, do not forget the return types. Here is an example of how you can define these methods:
+```
+public function getDescription(): string
+    {
+        return $this->attributes['description'];
+    }
+
+    public function setDescription(string $desc): void
+    {
+        $this->attributes['description'] = $desc;
+    }
+```
 
 ### Routes
+* **Format**: You must use the String-Based routes definition for each route.
+```
+//Example
+Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');
+```
+* **Names**: define a name for each route using the standard "section.methodname". Use those names to refer to them within views or controllers.
+* **Controllers**: each route must be associated to a controller.
+* **URLS**: use descriptive and simple names for the URLS definition.
+* **HTTP methods**: do not forget to use the post, delete, get methods depending on the context.
+* Do not use logic inside the routes. You must use the routes only to refer to a controller.
+
+
 
 ### Views
+* **Blade extension**: You must use.blade.php for all views.
+* **Getters**: Access object attributes via getters.
+* **Layouts**: All views should extend layouts.app, except for admin views, which extend layouts.admin.
+* **CSS**: Admin-specific styles belong in admin.css, and application-wide styles in app.css.
+* **Use translations**: Display text using the lang function, except when content is extracted from a variable.
+* **HTML tabulation**: do not forget that the max indentation for HTML files is max 2 tabs.
