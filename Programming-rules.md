@@ -6,6 +6,7 @@
 * All the code must be in English (Except for the text in the views).
 * Use descriptive and meaningful names for variables, functions, and classes. (avoid names like ~~data1~~).
 * Use the camelCase to name the variables and methods.
+* Use the migrations Laravel system to create and edit models.
 * You must use global imports at the beginning of each code file. Do not use global imports after
 * Use descriptive commit messages (e.g., fix: resolve login bug instead of fixed stuff, feat: display all the products ordered by name).
 * Create an exclusive branch for each of the functionalities that you have.
