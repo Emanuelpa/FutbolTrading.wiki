@@ -50,7 +50,7 @@ class ClassName extends Model
 ```
 * **UseFactory**: if you are using factories to seed the database with fake data, make sure to write the "use HasFactory;" inside the class. If you are not, do not include that line.
 * **Eloquent relations**: Implement relationships using Eloquent’s belongsTo, hasMany, or hasOne.
-* **Methods**: You must implement all the getters and setters methods for each attribute, except from the setId() method. Do ot forget the timestamps() methods.
+* **Methods**: You must implement all the getters and setters methods for each attribute, except from the setId() method. Do not forget the timestamps() methods.
 * **Params and return types**: You must include the type for each param received for the methods. Also, do not forget the return types. Here is an example of how you can define these methods:
 ```
 public function getDescription(): string
