@@ -36,7 +36,7 @@ public function downloadInvoice($id)
     return $pdf->download('factura_'.$order->getId().'.pdf');
 }
 
-View for this function: cart/invoice
+### View for this function: cart/invoice
 
 
 <!DOCTYPE html>
