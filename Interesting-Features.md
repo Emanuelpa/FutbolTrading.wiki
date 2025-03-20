@@ -5,6 +5,7 @@ Controller for this function: CartController
 
 ### Controller for this function: CartController
 
+```php
 public function downloadInvoice($id)
 {
     $order = Order::findOrFail($id);
@@ -34,7 +35,7 @@ public function downloadInvoice($id)
 
     return $pdf->download('factura_'.$order->getId().'.pdf');
 }
-
+```
 ### View for this function: cart/invoice
 
 ```php
