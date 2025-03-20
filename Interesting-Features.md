@@ -35,6 +35,7 @@ public function downloadInvoice($id)
 
 View for this function: cart/invoice
 
+{
 <!DOCTYPE html>
 <html>
 <head>
@@ -47,6 +48,7 @@ View for this function: cart/invoice
     <p>Total: ${{ number_format($order->getTotal(), 2) }}</p>
 </body>
 </html>
+}
 
 2. See your orders 
 
