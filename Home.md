@@ -14,4 +14,5 @@ FutbolTrading is a web application that provides a virtual trading platform for 
 * [Programming style guide](Programming-style-guide)
 * [Programming rules](Programming-rules)
 * [Interesting Features](Interesting-Features)
+* [Main Sections](Main-Sections)
 
