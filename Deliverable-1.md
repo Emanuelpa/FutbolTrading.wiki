@@ -13,11 +13,11 @@
 
 ## Class Diagram
 
-LINK:
-https://drive.google.com/file/d/1KowsydOC98S1NTaQkwBf4607IjaOpdoG/view?usp=sharing
+
 
 ## Architecture Diagram
 
 
-
+LINK:
+https://drive.google.com/file/d/1KowsydOC98S1NTaQkwBf4607IjaOpdoG/view?usp=sharing
 
