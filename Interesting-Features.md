@@ -50,7 +50,7 @@ public function downloadInvoice($id)
     <p>Total: ${{ number_format($order->getTotal(), 2) }}</p>
 </body>
 </html>
-
+```
 
 2. See your orders 
 
