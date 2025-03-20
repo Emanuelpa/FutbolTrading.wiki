@@ -1,13 +1,10 @@
 1. Download PDF:
  This functionality was integrated into the card purchasing flow, allowing the user to download their order in PDF format.
 
-```html
-<h2>Download PDF</h2>
-<p>This functionality was integrated into the card purchasing flow, allowing the user to download their order in PDF format.</p>
+Controller for this function: CartController
 
-<h3>Controller for this function: <code>CartController</code></h3>
+### Controller for this function: CartController
 
-<pre><code class="language-php">
 public function downloadInvoice($id)
 {
     $order = Order::findOrFail($id);
@@ -37,11 +34,10 @@ public function downloadInvoice($id)
 
     return $pdf->download('factura_'.$order->getId().'.pdf');
 }
-</code></pre>
 
-<h3>View for this function: <code>cart/invoice</code></h3>
+### View for this function: cart/invoice
 
-<pre><code class="language-html">
+```php
 <!DOCTYPE html>
 <html>
 <head>
@@ -54,7 +50,6 @@ public function downloadInvoice($id)
     <p>Total: ${{ number_format($order->getTotal(), 2) }}</p>
 </body>
 </html>
-</code></pre>
 
 
 2. See your orders 
