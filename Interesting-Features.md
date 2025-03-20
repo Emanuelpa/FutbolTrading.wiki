@@ -5,7 +5,7 @@
 ### Controller for this function: CartController
 
 ```php
-public function downloadInvoice($id)
+public function downloadInvoice(string $id): Response
 {
     $order = Order::findOrFail($id);
     $cardsInCart = Card::findMany(explode(', ', $order->item));
