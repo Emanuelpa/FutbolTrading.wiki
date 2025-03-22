@@ -1,4 +1,4 @@
-1. Download PDF:
+1.##  Download PDF:
  This functionality was integrated into the card purchasing flow, allowing the user to download their order in PDF format.
 
 
@@ -52,7 +52,7 @@ public function downloadInvoice(string $id): Response
 </html>
 ```
 
-2. You can view your order history and search for an identifier in a search bar.
+2. ## You can view your order history and search for an identifier in a search bar.
 
 Controller for this function: MyAccountController
 
@@ -151,7 +151,7 @@ class MyAccountController extends Controller
 
 ```
 
-3. Search cards:
+3. ## Search cards:
 This functionality allows users to search for a specific card.
 ### Controller for this function: CardController
 ```php
