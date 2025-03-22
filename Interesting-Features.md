@@ -151,7 +151,8 @@ View for this function: myaccount/orders
 
 ```
 
-3. 
+3. Search cards:
+This functionality allows users to search for a specific card.
 
 
 
