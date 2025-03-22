@@ -1,4 +1,4 @@
-1.##  Download PDF:
+## 1. Download PDF:
  This functionality was integrated into the card purchasing flow, allowing the user to download their order in PDF format.
 
 
