@@ -92,7 +92,7 @@ class MyAccountController extends Controller
 }
 ```
 
-View for this function: myaccount/orders
+### View for this function: myaccount/orders
 
 ```php
 @extends('layouts.app') 
