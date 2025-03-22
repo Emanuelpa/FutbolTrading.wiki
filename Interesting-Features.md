@@ -52,7 +52,7 @@ public function downloadInvoice(string $id): Response
 </html>
 ```
 
-2. ## You can view your order history and search for an identifier in a search bar.
+## 2. You can view your order history and search for an identifier in a search bar.
 
 Controller for this function: MyAccountController
 
@@ -151,7 +151,7 @@ class MyAccountController extends Controller
 
 ```
 
-3. ## Search cards:
+## 3. Search cards:
 This functionality allows users to search for a specific card.
 ### Controller for this function: CardController
 ```php
@@ -221,4 +221,4 @@ This functionality allows users to search for a specific card.
 @endsection
 ```
 
-4. 
+## 4. 
