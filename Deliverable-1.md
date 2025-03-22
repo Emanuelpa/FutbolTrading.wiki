@@ -10,6 +10,24 @@
 <img src="https://github.com/user-attachments/assets/4e65fe1a-287d-4c99-9288-01215b327980" width="400">
 
 ## Definitive Verbal Model
+### Project overview
+The project consists of developing a web application where users can purchase collectible football (soccer) cards. In addition to this main functionality, the app will allow users to list various football-related products for sale or trade, such as cards, cleats, balls, jerseys, and other sports accessories.
+### Project scope
+- Development of an e-commerce website focused on football-related products.
+- Implementation of a secure payment system to facilitate transactions.
+- User account management for buyers and sellers.
+- A listing system where users can upload images, descriptions, and prices for their items.
+- A wishlist feature for users to save their favorite cards.
+### Involved stakeholders
+- Buyers: Users looking to purchase football-related products.
+- Sellers: Users uploading football items to sale or trade.
+- Admin: Responsible for managing the app, can add, update or delete cards, verifies what other users upload to sale and ensuring smooth operations.
+### Proposal benefits
+- Creates a dedicated e-commerce for football fans.
+- Allows users to buy and sell a variety of football-related items.
+- Provides a secure and user-friendly shopping experience.
+- Encourages community interaction among football enthusiasts.
+- Expands accessibility, allowing users to trade items from anywhere.
 
 ## Class Diagram
 
