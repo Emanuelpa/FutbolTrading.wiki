@@ -215,28 +215,28 @@ This functionality allows users to search for a specific card.
 @endsection
 ```
 
-## 4. Filter trade items (Marketplace) by type:
+## 4. Filter trade products (Marketplace) by type:
 This function allows users to filter the marketplace by types.
 
 ### Controller for this function: TradeProductController
 ```php
     public function filterByType(Request $request)
     {
-    $type = $request->input('type');
+        $type = $request->input('type');
 
-    $viewData = [];
-    $viewData['title'] = __('TradeItem.tradeItem');
-    $viewData['subtitle'] = __('TradeItem.available');
-    $viewData['description'] = __('TradeItem.filtered_by') . ' ' . $type;
+        $viewData = [];
+        $viewData['title'] = __('TradeProduct.tradeItem');
+        $viewData['subtitle'] = __('TradeProduct.available');
+        $viewData['description'] = __('TradeProduct.filtered_by').' '.$type;
 
-    $query = TradeItem::where('user', '!=', Auth::id());
+        $query = TradeProduct::where('user', '!=', Auth::id());
 
-    if (!empty($type)) {
-        $query->where('type', $type);
-    }
-    $viewData['tradeItems'] = $query->get();
+        if (! empty($type)) {
+            $query->where('type', $type);
+        }
+        $viewData['tradeProducts'] = $query->get();
 
-    return view('tradeItem.index')->with('viewData', $viewData);
+        return view('tradeProduct.index')->with('viewData', $viewData);
     }
 ```
 ### View for this function: tradeProduct/index
