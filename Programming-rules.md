@@ -84,4 +84,4 @@ Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index')
 * **Layouts**: All views should extend layouts.app, except for admin views, which extend layouts.admin.
 * **CSS**: Admin-specific styles belong in admin.css, and application-wide styles in app.css.
 * **Use translations**: Display text using the lang function, except when content is extracted from a variable.
-* **HTML tabulation**: do not forget that the max indentation for HTML files is max 2 tabs.
+* **HTML tabulation**: do not forget that the max spaces per indentation for HTML files is max 2.
