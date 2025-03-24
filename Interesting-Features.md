@@ -5,35 +5,35 @@
 ### Controller for this function: CartController
 
 ```php
-public function downloadInvoice(string $id): Response
-{
-    $order = Order::findOrFail($id);
-    $cardsInCart = Card::findMany(explode(', ', $order->item));
-    $cardsInSession = session('cards');
+ public function downloadInvoice(string $id): Response
+    {
+        $order = Order::findOrFail($id);
+        $cardsInCart = Card::findMany(explode(', ', $order->item));
+        $cardsInSession = session('cards');
 
-    $quantities = [];
-    if ($cardsInSession) {
-        foreach ($cardsInCart as $card) {
-            if (isset($cardsInSession[$card->getId()])) {
-                $quantities[$card->getId()] = $cardsInSession[$card->getId()];
-            } else {
+        $quantities = [];
+        if ($cardsInSession) {
+            foreach ($cardsInCart as $card) {
+                if (isset($cardsInSession[$card->getId()])) {
+                    $quantities[$card->getId()] = $cardsInSession[$card->getId()];
+                } else {
+                    $quantities[$card->getId()] = 1;
+                }
+            }
+        } else {
+            foreach ($cardsInCart as $card) {
                 $quantities[$card->getId()] = 1;
             }
         }
-    } else {
-        foreach ($cardsInCart as $card) {
-            $quantities[$card->getId()] = 1;
-        }
+
+        $pdf = Pdf::loadView('cart.invoice', [
+            'order' => $order,
+            'cards' => $cardsInCart,
+            'quantities' => $quantities,
+        ]);
+
+        return $pdf->download('factura_'.$order->getId().'.pdf');
     }
-
-    $pdf = Pdf::loadView('cart.invoice', [
-        'order' => $order,
-        'cards' => $cardsInCart,
-        'quantities' => $quantities,
-    ]);
-
-    return $pdf->download('factura_'.$order->getId().'.pdf');
-}
 ```
 ### View for this function: cart/invoice
 
@@ -41,13 +41,12 @@ public function downloadInvoice(string $id): Response
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Factura de Compra</title>
+<title>{{__('Purchase.purchase_invoice')}}</title>
 </head>
 <body>
-    <h1>Factura de Compra</h1>
-    <p>Número de Orden: {{ $order->getId() }}</p>
-    <p>Fecha: {{ $order->created_at }}</p>
-    <p>Total: ${{ number_format($order->getTotal(), 2) }}</p>
+    <p>{{__('Purchase.order_number')}}: {{ $order->getId() }}</p>
+    <p>{{__('Purchase.date')}}: {{ $order->created_at }}</p>
+    <p>{{__('Purchase.total')}}: ${{ number_format($order->getTotal(), 2) }}</p>
 </body>
 </html>
 ```
@@ -68,16 +67,23 @@ use Illuminate\View\View;
 
 class MyAccountController extends Controller
 {
-    public function orders(Request $request): View
+   public function orders(Request $request): View
     {
         $viewData = [];
         $viewData['title'] = __('MyAccount.title');
         $viewData['subtitle'] = __('MyAccount.subtitle');
         $viewData['order'] = __('MyAccount.order');
         $viewData['not_purchased'] = __('MyAccount.not_purchased');
+        $viewData['item_id'] = __('MyAccount.item_id');
+        $viewData['product_name'] = __('MyAccount.product_name');
+        $viewData['price'] = __('MyAccount.price');
+        $viewData['quantity'] = __('MyAccount.quantity');
+        $viewData['date'] = __('MyAccount.date');
+        $viewData['total'] = __('MyAccount.total');
+        $viewData['payment_method'] = __('MyAccount.payment_method');
 
         $searchTerm = $request->input('search');
-        $query = Order::with(['items.card'])->where('user_id', Auth::user()->getId());
+        $query = Order::with(['items.card'])->where('user', Auth::user()->getId());
 
         if ($searchTerm) {
             $query->where(function ($q) use ($searchTerm) {
@@ -85,6 +91,7 @@ class MyAccountController extends Controller
                     ->orWhere('paymentMethod', 'like', '%'.$searchTerm.'%');
             });
         }
+
         $viewData['orders'] = $query->get();
 
         return view('myaccount.orders')->with('viewData', $viewData);
@@ -113,16 +120,16 @@ class MyAccountController extends Controller
   {{__('MyAccount.order')}} {{ $order->getId() }} 
   </div> 
   <div class="card-body text-dark"> 
-    <b>Date:</b> {{ $order->getCreatedAt() }}<br /> 
-    <b>Total:</b> ${{ $order->getTotal() }}<br />
-    <b>Método de Pago:</b> {{ $order->getPaymentMethod() }}<br />
+    <b>{{__('MyAccount.date')}}</b> {{ $order->getCreatedAt() }}<br /> 
+    <b>{{__('MyAccount.total')}}:</b> ${{ $order->getTotal() }}<br />
+    <b>{{__('MyAccount.payment_method')}}</b> {{ $order->getPaymentMethod() }}<br />
     <table class="table table-bordered table-striped text-center mt-3"> 
       <thead> 
         <tr> 
-          <th scope="col">Item ID</th> 
-          <th scope="col">Product Name</th> 
-          <th scope="col">Price</th> 
-          <th scope="col">Quantity</th> 
+          <th scope="col">{{__('MyAccount.item_id')}}</th> 
+          <th scope="col">{{__('MyAccount.product_name')}}</th> 
+          <th scope="col">{{__('MyAccount.price')}}</th> 
+          <th scope="col">{{__('MyAccount.quantity')}}</th> 
         </tr> 
       </thead> 
       <tbody> 
