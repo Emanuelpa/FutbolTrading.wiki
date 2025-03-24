@@ -30,7 +30,7 @@ The project consists of developing a web application where users can purchase co
 - Expands accessibility, allowing users to trade items from anywhere.
 
 ## Class Diagram
-
+https://drive.google.com/file/d/1tmJIf4BfqVG9JGhSrWyUyBFfb9XVTJhU/view?usp=sharing 
 
 
 ## Architecture Diagram
