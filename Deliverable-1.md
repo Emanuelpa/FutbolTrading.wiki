@@ -30,8 +30,8 @@ The project consists of developing a web application where users can purchase co
 - Expands accessibility, allowing users to trade items from anywhere.
 
 ## Class Diagram
-https://drive.google.com/file/d/1tmJIf4BfqVG9JGhSrWyUyBFfb9XVTJhU/view?usp=sharing 
 
+![FutbolTrading](https://github.com/user-attachments/assets/5c232ade-65d3-4eb6-b804-13fecf38c528)
 
 ## Architecture Diagram
 
