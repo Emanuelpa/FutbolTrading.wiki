@@ -9,3 +9,6 @@
 
 ## Admin section:
 <img width="1470" alt="Captura de pantalla 2025-03-24 a la(s) 8 25 05 p m" src="https://github.com/user-attachments/assets/d8592f8a-efa9-4758-ab98-99a049817519" />
+
+<img width="1470" alt="Captura de pantalla 2025-03-24 a la(s) 8 25 05 p m" src="https://github.com/user-attachments/assets/de921eba-514d-4c13-8c42-5f7e9b6fb1c2" />
+
