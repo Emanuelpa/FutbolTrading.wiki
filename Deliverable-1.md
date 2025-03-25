@@ -25,7 +25,6 @@ The project consists of developing a web application where users can purchase co
 ### Proposal benefits
 - Creates a dedicated e-commerce for football fans.
 - Allows users to buy and sell a variety of football-related items.
-- Provides a secure and user-friendly shopping experience.
 - Encourages community interaction among football enthusiasts.
 - Expands accessibility, allowing users to trade items from anywhere.
 
