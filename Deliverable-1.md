@@ -34,7 +34,5 @@ The project consists of developing a web application where users can purchase co
 
 ## Architecture Diagram
 
-
-LINK:
-https://drive.google.com/file/d/1KowsydOC98S1NTaQkwBf4607IjaOpdoG/view?usp=sharing
+![MVC](https://github.com/user-attachments/assets/3bd0bbbc-ff71-4e5c-8cc1-4d99bf566e56)
 
