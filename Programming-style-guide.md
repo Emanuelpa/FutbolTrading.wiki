@@ -10,20 +10,16 @@
 * **PSR standards** – Supports PSR-12 and Laravel’s own conventions.
 * **Fast and lightweight** – Optimized for speed and ease of use.
 
-## Installing and runnig **Laravel Pint**
+## Runnig **Laravel Pint**
 Pint is automatically installed with all new Laravel applications so you may start using it immediately. You do not require to do any configuration.
 
-The Laravel Version used in this project does not need a Pint installation, because it is included in Laravel framework. If you are using older versions, you may install Laravel Pint via Composer: 
-```
-composer require laravel/pint --dev
-```
-
-To tun Pint, you can instruct Pint to fix code style issues by invoking the pint binary that is available in your project's vendor/bin directory: 
+To use Pint, run this command in the console at your project root:
 ```
 ./vendor/bin/pint
 ```
 
-You also can select a specific folder or file to run Pint: 
+You also can select a specific folder or file to run Pint:
+In console run: 
 ```
 ./vendor/bin/pint app/Models
 ```
@@ -32,4 +28,8 @@ You also can select a specific folder or file to run Pint:
 ./vendor/bin/pint app/Models/User.php
 ```
 
+## When should you use**Laravel Pint**?
+Run the Pint command everytime before commiting to GitHub.
+
+## More info
 If you want to know more about Laravel Pint, here is the  official documentation [Laravel Pint](https://laravel.com/docs/12.x/pint#installation)
