@@ -27,7 +27,7 @@ In console run:
 ./vendor/bin/pint app/Models/User.php
 ```
 
-## When should you use**Laravel Pint**?
+## When should you use **Laravel Pint**?
 Run the Pint command everytime before commiting to GitHub.
 
 ## More info
