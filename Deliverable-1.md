@@ -30,7 +30,7 @@ The project consists of developing a web application where users can purchase co
 
 ## Class Diagram
 
-![class futboltrading drawio-3](https://github.com/user-attachments/assets/0a520447-9af8-40e5-94de-f8f5a19c653a)
+<img width="976" alt="Captura de pantalla 2025-05-19 a la(s) 10 47 11 p m" src="https://github.com/user-attachments/assets/61778330-7919-456d-aafc-5f846e1b0a64" />
 
 ## Architecture Diagram
 
